@@ -1,8 +1,2 @@
-User-agent: OAI-SearchBot
-Disallow: /
-
-User-agent: PerplexityBot
-Disallow: /
-
 User-agent: *
 Allow: /
