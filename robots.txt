@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://paulcodrea.com/catalogue/sitemap.xml
